@@ -1,6 +1,6 @@
 // BEBC Badminton — offline service worker
 // Caches the app so it opens and runs with no internet at the gym.
-const CACHE = 'bebc-v30';
+const CACHE = 'bebc-v31';
 self.addEventListener('install', e => {
   self.skipWaiting();
   e.waitUntil(caches.open(CACHE).then(c => c.addAll(['./', './index.html', './preview.png'])).catch(()=>{}));
